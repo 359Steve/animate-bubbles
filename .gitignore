@@ -4,6 +4,10 @@
 # Log file
 *.log
 
+# Node.js and Vite
+node_modules/
+dist/
+
 # BlueJ files
 *.ctxt
 
